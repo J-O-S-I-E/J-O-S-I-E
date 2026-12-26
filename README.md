@@ -81,7 +81,6 @@
       <h3>🩺 DiagnosisCloud – AI Symptom Checker</h3>
       <p>Senior project built with a team of 4: a mobile and web app that ranks likely conditions with LightGBM and Claude, flags emergencies with fixed safety rules, and guides users to self-care, a doctor, or 911. Designed the Figma UI, logo, and design system; scaffolded the FastAPI and Expo codebase; built onboarding, multi-area body map intake, results, MedlinePlus condition details, PDF export, and provider search; connected intake to the ML model and Claude; and handled deployment and hosting.</p>
       <p>
-        <a href="https://github.com/NYIT-Senior-Project-26/Diagnosis-Cloud"><img src="https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white"/></a>
         <a href="https://diagnosis-cloud-web.onrender.com/"><img src="https://img.shields.io/badge/Live%20Demo-00B4D8?style=flat"/></a>
         <img src="https://img.shields.io/badge/React%20Native-20232A?style=flat&logo=react&logoColor=61DAFB"/>
         <img src="https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white"/>
